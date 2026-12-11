@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: anthropic
-  version: "2.19.0"
+  version: "2.20.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/anthropics/anthropic-sdk-python/archive/v${{ version }}.tar.gz
-  sha256: 1cc60f231f5eceae963274d509e15d7a11367099ac9ba1069d02e11d5c7978a8
+  sha256: 92ebb909dad1af1219fc604acded4a2b9c26c8ccb54a8cfb44505aca59ea3b06
 
 build:
   number: 0
